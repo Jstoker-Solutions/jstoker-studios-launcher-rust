@@ -1,0 +1,16 @@
+{
+  "dark_mode": true,
+  "big_picture": false,
+  "parental_enabled": false,
+  "parental_pin": "",
+  "school_time": false,
+  "screen_time_enabled": false,
+  "screen_time_limit_mins": 60,
+  "screen_time_used_secs": 1,
+  "per_game": {
+    "plummet": {
+      "extra_args": "",
+      "blocked_by_parent": false
+    }
+  }
+}

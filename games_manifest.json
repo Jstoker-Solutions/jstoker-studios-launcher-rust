@@ -1,0 +1,13 @@
+[
+  {
+  "id": "plummet",
+  "name": "Plummet",
+  "version": "26.4.2",
+  "kind": "archive_zip",
+  "download_url": "https://jstoker11tech19643.tailfaa9e1.ts.net/dl/plummet-26.4.2_windows.zip",
+  "sha256": "3799970de0b2f7f20f29ab89f00528844a60786fc37e1d4115fa6b2c7c77d6f7",
+  "install_dir": "library/plummet",
+  "executable": "library/plummet/Plummet.exe",
+  "args": []
+}
+]
